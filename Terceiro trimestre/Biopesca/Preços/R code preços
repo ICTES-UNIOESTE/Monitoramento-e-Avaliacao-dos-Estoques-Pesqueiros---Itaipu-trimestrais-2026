@@ -8,7 +8,7 @@
 
 rm(list = ls())
 
-setwd("C:/Users/lg_ri/Dropbox/Postdoc/UNIOESTE/Relatórios Itaipu/R biopesca/Trimestral 2 2026")
+setwd("C:/Users/Administrador/Dropbox/Postdoc/UNIOESTE/Relatórios Itaipu/R biopesca/Trimestral 3 2026")
 
 library(readxl)
 library(dplyr)
@@ -19,7 +19,7 @@ library(openxlsx)
 
 Precos <- data.frame(
   read_xlsx(
-    "Biopesca_2026_ Trimestral2_JJA.xlsx",
+    "Biopesca_2026_ bimestral.xlsx",
     sheet = "Preços"
   ),
   check.names = FALSE
