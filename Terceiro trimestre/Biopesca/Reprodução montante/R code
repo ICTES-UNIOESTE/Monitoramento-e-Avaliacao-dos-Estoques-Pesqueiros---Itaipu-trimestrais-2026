@@ -6,7 +6,7 @@
 rm(list = ls())
 
 # Pasta de trabalho
-setwd("C:/Users/lg_ri/Dropbox/Postdoc/UNIOESTE/Relatórios Itaipu/R biopesca/Trimestral 2 2026")
+setwd("C:/Users/Administrador/Dropbox/Postdoc/UNIOESTE/Relatórios Itaipu/R biopesca/Trimestral 3 2026")
 
 library(readxl)
 library(tidyr)
@@ -14,7 +14,7 @@ library(dplyr)
 library(ggplot2)
 library(openxlsx)
 
-arquivo <- "Biopesca_2026_ Trimestral2_JJA.xlsx"
+arquivo <- "Biopesca_2026_ bimestral.xlsx"
 
 # Leitura da aba Biometria
 BioTri26 <- data.frame(read_xlsx(arquivo, sheet = "Biometria"), check.names = TRUE)
